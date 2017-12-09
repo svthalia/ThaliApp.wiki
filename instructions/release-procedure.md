@@ -1,0 +1,1 @@
+Releasing the ThaliApp is a breeze. Coming soon to a wiki in your neighbourhood.
