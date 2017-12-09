@@ -1,7 +1,9 @@
 # Getting started
 
-- [concrexit wiki](https://gitlab.science.ru.nl/thalia/concrexit/wikis)
-- [React-Native documentation](https://git-scm.com/book/en/v2/Getting-Started-Git-Basics)
+- [tryGit](https://try.github.io/)
+- [Git Basics](https://git-scm.com/book/en/v2/Getting-Started-Git-Basics)
+- [Git Cheatsheet](https://rogerdudler.github.io/git-guide/)
+- [React-Native documentation](https://facebook.github.io/react-native/)
 - [Getting Started with Redux](https://egghead.io/courses/getting-started-with-redux)
 - [Redux Documentation](https://redux.js.org/)
 - [Redux-Saga Documentation](https://redux-saga.js.org/)
