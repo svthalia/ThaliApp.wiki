@@ -9,3 +9,7 @@
 - [Redux-Saga Documentation](https://redux-saga.js.org/)
 - [ThaliApp setup](https://gitlab.science.ru.nl/thalia/ThaliApp-react#getting-started)
 - [Your first contribution](/getting-started/your-first-contribution)
+
+# Instructions
+
+- [Release procedure](/instructions/release-procedure)
