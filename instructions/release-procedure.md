@@ -8,7 +8,7 @@ Start by setting up the development environment using the [README](https://gitla
 2. Run `cd android && ./gradlew assembleRelease`
 3. Place the keystore in the `android` directory
 4. Find the location of `apksigner` in your Android SDK directory. It's part of the build tools so it should be in `<android sdk>/build-tools/<tools version>`
-5. Run `apksigner sign -ks thaliapp.keystore --out app-release.apk app/build/outputs/apk/app-release-unsigned.apk`
+5. Run `<location>/apksigner sign -ks thaliapp.keystore --out app-release.apk app/build/outputs/apk/app-release-unsigned.apk`
 6. Upload the APK to the Play Store
 7. Release!
 
