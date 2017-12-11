@@ -4,7 +4,7 @@ Releasing Android
 Start by setting up the development environment using the [README](https://gitlab.science.ru.nl/thalia/ThaliApp-react/blob/master/README.md), obtain the signing keystore and it's passwords.
 
 0. Update the `versionCode` and `versionName` values in `android/app/build.gradle` and commit
-1. Tag your release in Git
+1. Tag your release in Git and write release notes
 1. Open a terminal
 2. Run `cd android && ./gradlew assembleRelease`
 3. Place the keystore in the `android` directory
