@@ -16,6 +16,15 @@ Once we started working on the app we noticed that our app might become so compl
 
 In addition we added [Redux Saga](https://redux-saga.js.org/) to the mix. This makes the use of application side effects (data fetching, reading a cache etc)  easier. What we basically do is dispatch an action that the saga receives and responds to by dispatching more actions,  and executing side effects. Eventually the saga dispatches an action that is handled by the reducer resulting in a new application state. Sounds confusing? Maybe the [README](https://redux-saga.js.org/) will help.
 
+## Issues
 
+To manage our work we're using GitLab's built-in issues system and some templates. This list contains the bugs, new features and changes that we are planning on doing some time. We can use tags to differentiate types of issues, some may have a higher priority than others for example. You can find our current issue list [here](https://gitlab.science.ru.nl/thalia/ThaliApp-react/issues).
 
+Working on your own issue basically goes like this:
+1. Assign the issue to yourself.
+2. Create a branch with the issue name/number.
+3. Make changes in the code.
+4. Create a [Merge Request (MR)](https://gitlab.science.ru.nl/thalia/ThaliApp-react/merge_requests).
+5. Solve potential discussions.
+6. Someone else will merge your changes once they've been checked.
 
