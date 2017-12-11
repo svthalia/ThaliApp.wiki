@@ -69,3 +69,9 @@ Let's analyse this issue:
 - We need to add the field to the users API of the website.
 
 If you don't want to do any work on the website you can use [this branch](#todo). Otherwise you can base your work on [your first contribution to concrexit](https://gitlab.science.ru.nl/thalia/concrexit/wikis/getting-started/your-first-contribution).
+
+And now you're on your own. Solve this issue for us and learn the basic in-and-outs of the ThaliApp. Although you can work on your own branch, please don't make a merge request on our repository, just ask a Technicie member to review your work ;)
+
+## Help I don't know what to do!
+
+We're not horrible people and you're welcome to ask every question you want. ~~However, we prepared hints that you can use if you're stuck. You can find the first one [here](./Your-first-contribution/hint-1).~~ We'll soon prepare some hints :)
