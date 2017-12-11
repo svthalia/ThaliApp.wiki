@@ -67,3 +67,5 @@ Let's analyse this issue:
 - It's a field for the shoe size.
 - It should be hidden when not available.
 - We need to add the field to the users API of the website.
+
+If you don't want to do any work on the website you can use [this branch](#todo). Otherwise you can base your work on [your first contribution to concrexit](https://gitlab.science.ru.nl/thalia/concrexit/wikis/getting-started/your-first-contribution).
