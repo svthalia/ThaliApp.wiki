@@ -53,9 +53,11 @@ Add shoe size to user profiles
 
 ### Desired behaviour
 
-We [added the shoe size to member profiles on the website](https://gitlab.science.ru.nl/thalia/concrexit/wikis/getting-started/your-first-contribution#your-first-issue) and need to do the same for the app. Note that it should only be shown when it's available.
+We would like to know the shoe size of our members so that we can reserve shoes at the bowling alley and skiing resort without asking for the same information each year.
 
-Currently the API provided by the website doesn't return the shoe size, so it should be added first.
+Just like the functionality on [the website](https://gitlab.science.ru.nl/thalia/concrexit/wikis/getting-started/your-first-contribution#your-first-issue) we want to show the shoe size on the public user profiles. Note that it should only be shown when it's available.
+
+Currently the API provided by the website doesn't return the shoe size yet, so it should be added first.
 
 ---
 
