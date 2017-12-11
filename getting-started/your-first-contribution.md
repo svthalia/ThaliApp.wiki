@@ -28,3 +28,40 @@ Working on your own issue basically goes like this:
 5. Solve potential discussions.
 6. Someone else will merge your changes once they've been checked.
 
+## Releases
+
+Once in a while we deploy a new version of the app. This is most likely coordinated by the committee's chair. He or she collects all issues that should be included in the release, creates a release branch and tag, writes release notes and makes an announcement. Nothing you should worry about yet :)
+
+# Setting up your environment
+
+Before you can dive into the project you need to setup your development environment.
+We're assuming that you have installed Git and a version of Node. Which version you need depends on when you're reading this. Just check the 'Getting started' section in the [README](https://gitlab.science.ru.nl/thalia/ThaliApp-react/tree/master#getting-started) for more details.
+
+Once you have cloned the repository and installed all dependencies you can open the project. At the time of writing there is an awesome [JetBrains discount for students](https://www.jetbrains.com/student/) that offers their products, including WebStorm, for free. But Sublime Text, VS Code or Atom would do too. And if you're not really into IDE's you could just use VIM :shrug:.
+
+# Your first issue
+
+Now that you have the environment ready you can start working on your first issue:
+
+---
+
+~feature ~"priority: low" ~api
+
+### One-sentence description
+
+Add shoe size to user profiles
+
+### Desired behaviour
+
+We [added the shoe size to member profiles on the website](https://gitlab.science.ru.nl/thalia/concrexit/wikis/getting-started/your-first-contribution#your-first-issue) and need to do the same for the app. Note that it should only be shown when it's available.
+
+Currently the API provided by the website doesn't return the shoe size, so it should be added first.
+
+---
+
+Let's analyse this issue:
+- It's about users.
+- We need to show a field on the user profile.
+- It's a field for the shoe size.
+- It should be hidden when not available.
+- We need to add the field to the users API of the website.
