@@ -1,3 +1,7 @@
+Useful resources
+-----------------
+Free stock image to be used as profile image in screenshots: https://www.pexels.com/photo/seluathe-of-man-wearing-hat-695799/
+
 Releasing Android
 -----------------
 
