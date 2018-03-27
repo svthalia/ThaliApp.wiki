@@ -19,19 +19,6 @@ Start by setting up the development environment using the [README](https://gitla
 6. Upload the APK to the Play Store
 7. Release!
 
-### Buddybuild
-
-0. Update the `versionCode` and `versionName` values in `android/app/build.gradle` and commit
-1. Tag your release in Git and write release notes
-2. Go to https://dashboard.buddybuild.com/
-3. Find the build that was made of your tag or make one if it doesn't exist
-4. Open the build details
-5. Open the 'Google Play' tab
-6. Select the 'release' variant
-7. Select the production track
-8. Press 'Publish to the Google Play Store'
-7. Profit!
-
 
 Releasing iOS
 -----------------
