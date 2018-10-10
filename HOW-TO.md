@@ -206,7 +206,7 @@ export default function loadEvent(state = initialState, action = {}) {
 
 We look at the `type` of the action to know what we should do with it. That's why it's so important that each action specifies a unique type. Then we update the state accordingly, either with predefined values like the `status` or `loading` fields, or with information contained in the action like `eventData` or `eventRegistrations`. Whenever an action type is not relevant for this reducer, we simply return the state that was passed to the reducer, so we maintain the current state for this module.
 
-In `reducers/init.js`, we combine all these reducers and tell Redux that all our reducers have to receive an action. It also combines all reducers into our global state, so we can access it in `mapStateToProps`. Maybe you still recognize the `data` and `status` fields that we included in the EventScreen, using `state.event.data` and `state.event.status` respectively.
+In `reducers/index.js`, we combine all these reducers and tell Redux that all our reducers have to receive an action. It also combines all reducers into our global state, so we can access it in `mapStateToProps`. Maybe you still recognize the `data` and `status` fields that we included in the EventScreen, using `state.event.data` and `state.event.status` respectively.
 
 Now that we know how to perform actions and handle them to change our state, we can add interaction to the app. However, many actions are more complex than just changing the way a component renders or navigating to another component. Things like retrieving data from the website, for example. In order to handle these actions in a neat way, we introduce a new layer between the actions and the reducers, called _sagas_.
 
