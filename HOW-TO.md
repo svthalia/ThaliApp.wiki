@@ -211,7 +211,7 @@ In `reducers/index.js`, we combine all these reducers and tell Redux that all ou
 Now that we know how to perform actions and handle them to change our state, we can add interaction to the app. However, many actions are more complex than just changing the way a component renders or navigating to another component. Things like retrieving data from the website, for example. In order to handle these actions in a neat way, we introduce a new layer between the actions and the reducers, called _sagas_.
 
 ## Sagas
-Sagas are functions that should be run in the background, and perform complex (or at least, non-trivial) tasks. Just like reducers, they can be initialized using actions. In its turn, a saga can dispatch new actions, too, that are then caught by the reducers to change the state.
+Sagas are functions that should be run in the background, and perform complex (or at least, non-trivial) tasks. More specifically, sagas handle all effects that happen outside of the app. For instance, HTTP requests are handled by sagas, as are file system operations. Just like reducers, they can be initialized using actions. In its turn, a saga can dispatch new actions, too, that are then caught by the reducers to change the state.
 
 A simple instance where we use sagas is the login screen. When a user presses the login button, we dispatch the `login` action. This is then caught by the `signIn` saga, which handles everything that should happen when a user wants to login. The (simplified) `signIn` saga is displayed below.
 
