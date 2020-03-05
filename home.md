@@ -7,10 +7,10 @@
 - [Getting Started with Redux](https://egghead.io/courses/getting-started-with-redux)
 - [Redux Documentation](https://redux.js.org/)
 - [Redux-Saga Documentation](https://redux-saga.js.org/)
-- [ThaliApp setup](https://gitlab.science.ru.nl/thalia/ThaliApp-react#getting-started)
-- [Introductory HOW TO](https://gitlab.science.ru.nl/thalia/ThaliApp/wikis/HOW-TO)
-- [Your first contribution](/getting-started/your-first-contribution)
+- [ThaliApp setup](https://github.com/thaliawww/ThaliApp#getting-started)
+- [Introductory HOW TO](https://github.com/thaliawww/ThaliApp/wiki/HOW-TO)
+- [Your first contribution](./your-first-contribution)
 
 # Instructions
 
-- [Release procedure](/instructions/release-procedure)
+- [Release procedure](./release-procedure)

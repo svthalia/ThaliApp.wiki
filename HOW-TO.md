@@ -363,4 +363,4 @@ So, in order to add a new screen and allow the user to navigate to it, we have t
 * Catch the action in the navigation saga and forward it to the correct function.
 
 # Final notes
-Hopefully you now understand the basics of the app, how everything works together, et cetera. To get started with your own contributions to the app, check out how to make [your first contribution](https://gitlab.science.ru.nl/thalia/ThaliApp/wikis/getting-started/your-first-contribution), or get started on one of our [open issues](https://gitlab.science.ru.nl/thalia/ThaliApp/issues).
+Hopefully you now understand the basics of the app, how everything works together, et cetera. To get started with your own contributions to the app, check out how to make [your first contribution](https://github.com/thaliawww/ThaliApp/wikis/getting-started/your-first-contribution), or get started on one of our [open issues](https://github.com/thaliawww/ThaliApp/issues).

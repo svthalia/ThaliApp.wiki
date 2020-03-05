@@ -7,7 +7,7 @@ Releasing Android
 
 ### Local machine
 
-Start by setting up the development environment using the [README](https://gitlab.science.ru.nl/thalia/ThaliApp-react/blob/master/README.md), obtain the upload keystore and it's passwords.
+Start by setting up the development environment using the [README](https://github.com/thaliawww/ThaliApp/blob/master/README.md), obtain the upload keystore and it's passwords.
 
 0. Update the `versionCode` and `versionName` values in `android/app/build.gradle` and commit
 1. Tag your release in Git and write release notes
@@ -25,7 +25,7 @@ Releasing iOS
 
 ### Local machine
 
-Start by setting up the development environment using the [README](https://gitlab.science.ru.nl/thalia/ThaliApp-react/blob/master/README.md) and obtain access to Thalia's developer account.
+Start by setting up the development environment using the [README](https://github.com/thaliawww/ThaliApp/blob/master/README.md) and obtain access to Thalia's developer account.
 
 0. Setup the developer account in Xcode and install certificates for distribution
 1. Increase the build number value and commit
